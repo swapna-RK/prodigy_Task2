@@ -1,0 +1,84 @@
+body {
+    background-color: #00c1e7e7;
+    color: #ffffff;
+    display:flex;
+    align-content: center;
+    justify-content: center;
+    position: relative;
+  }
+  
+  h1 {
+    font-size: 48px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 200;
+    text-align: center;
+    line-height: 59px;
+    padding: 0 64px;
+    margin: 0;
+  }
+  
+  .stopwatch {
+    display: grid;
+    justify-items: center;
+    grid-row-gap: 23px;
+    width: 100%;
+    padding-top: 25px;
+  }
+  
+  .circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 270px;
+    width: 270px;
+    border: 2px solid;
+    border-radius: 50%;
+  }
+  
+  .time {
+    font-family: "Roboto Mono", monospace;
+    font-weight: 300;
+    font-size: 48px;
+  }
+  
+  .gold {
+    font-weight: 900;
+    color: #f26a4c;
+    text-shadow: 0 0 0px #fff, 0 0 50px #f2c94c;
+  }
+  
+  .controls {
+    display: flex;
+    justify-content: space-between;
+    width: 187px;
+  }
+  
+  button {
+    border-radius: 20px;
+    color: #f2c94c;
+    cursor: pointer;
+    background: radial-gradient(120 ,120,120);
+    padding: 0;
+    border: 0;
+    margin: 0;
+    outline: none;
+  }
+  
+  #playButton {
+    display: block;
+  }
+  
+  #pauseButton {
+    display: none;
+  }
+
+  h2 {
+    text-shadow: 0 0 0px #fff, 0 0 50px #f2c94c;
+    color: #f2c94c;
+    cursor: pointer;
+    background: transparent; 
+    padding: 0;
+    border: 0;
+    margin: 0;
+    outline: 0;
+  }
